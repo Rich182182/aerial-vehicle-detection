@@ -1,0 +1,52 @@
+{
+  "eval_1": {
+    "filename": "eval_1.mp4",
+    "split": "eval",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "total_frames": 918,
+    "extract_step": 15,
+    "extracted_frames": 62
+  },
+  "train_A": {
+    "filename": "train_A.mp4",
+    "split": "train",
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "total_frames": 576,
+    "extract_step": 15,
+    "extracted_frames": 39
+  },
+  "train_B": {
+    "filename": "train_B.mp4",
+    "split": "train",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "total_frames": 750,
+    "extract_step": 12,
+    "extracted_frames": 63
+  },
+  "train_C": {
+    "filename": "train_C.mp4",
+    "split": "train",
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976,
+    "total_frames": 405,
+    "extract_step": 12,
+    "extracted_frames": 34
+  },
+  "train_D": {
+    "filename": "train_D.mp4",
+    "split": "train",
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "total_frames": 734,
+    "extract_step": 15,
+    "extracted_frames": 49
+  }
+}
