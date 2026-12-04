@@ -41,11 +41,15 @@ Frames were sampled at **2 FPS** (`extract_step = round(fps / 2)`) from the Pexe
 
 | `train_A` (Interchange) | `train_B` (Rural Highway) |
 | :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/9851da6d-f3c0-4c73-aed4-bb0b73885770" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/1114bbee-a2c1-4ca8-8ae3-ed07051f176f" controls="controls" width="100%"></video> |
+| <video src="https://github.com/user-attachments/assets/6349ea14-81d5-400a-b671-e27b39456ad0" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/eee5acf2-18b9-4f13-a5a8-78227e6d2b74" controls="controls" width="100%"></video> |
 
 | `train_C` (Highway Oblique) | `train_D` (Urban Intersection) |
 | :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/197477fa-bab8-4c77-8ce1-27f760cc8957" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/c5f5ef51-bd80-4c02-95d2-fb1e6ff2723a" controls="controls" width="100%"></video> |
+| <video src="https://github.com/user-attachments/assets/2bc1cb34-578f-4719-a4ef-39edbc7f5024" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/a684c31c-3b27-4a2d-86e2-488e98868715" controls="controls" width="100%"></video> |
+
+| `eval_1` (Nadir City Road) | `eval_2` (Highway Interchange) |
+| :---: | :---: |
+| <video src="https://github.com/user-attachments/assets/827a20bf-12c0-46cd-bc3a-11db47d74f77" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/cf7fb4e7-cf51-45f0-84fa-69d9cdb5a51b" controls="controls" width="100%"></video> |
 
 ---
 
@@ -100,7 +104,7 @@ Evaluated once on the held-out `eval` split (`eval_1` + `eval_2`) using `weights
 
 | `eval_1` (Nadir City Road) | `eval_2` (Highway Interchange) |
 | :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/85305ca0-80e3-48e9-a14f-3afc096e6277" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/a9ee2214-47f5-4262-97b9-a45100cdb0ec" controls="controls" width="100%"></video> |
+| <video src="https://github.com/user-attachments/assets/3cca2553-dd65-433e-b708-d1a6d79d33cf" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/b25b8029-4219-4194-abcd-3d872ae95135" controls="controls" width="100%"></video> |
 
 ### Error Analysis
 * **Domain & scale mismatch (`eval_1`):** Training data (`train_A`, `train_B`, `train_D`) is dominated by small oblique objects (`10–30 px`, including dense scooters in `train_D` and sub-12 px horizon targets), whereas `eval_1` is a low-altitude 90° nadir clip with large `150+ px` vehicles. Trained from scratch at `446,973` parameters without COCO pretraining, the detector over-specialized on small local contrast features—fragmenting large nadir cars into multiple overlapping boxes and firing repeatedly on rectangular drainage grates and red umbrellas (`743 FP` in `0–200 m`).
