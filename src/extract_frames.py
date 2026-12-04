@@ -2,10 +2,7 @@ import json
 from pathlib import Path
 import cv2
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-RAW_VIDEOS_DIR = PROJECT_ROOT / "data" / "raw_videos"
-FRAMES_DIR = PROJECT_ROOT / "data" / "frames"
-META_PATH = PROJECT_ROOT / "data" / "video_meta.json"
+from src.config import FRAMES_DIR, RAW_VIDEOS_DIR, VIDEO_META_PATH as META_PATH
 
 
 def extract_frames(

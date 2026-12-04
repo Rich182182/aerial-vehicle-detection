@@ -1,0 +1,6 @@
+path: E:/Datasets/aerial-vehicle-detection/data/yolo_dataset
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: vehicle

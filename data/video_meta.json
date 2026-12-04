@@ -9,6 +9,15 @@
     "extract_step": 15,
     "extracted_frames": 62
   },
+  "eval_2": {
+    "source_file": "eval_2.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97,
+    "total_frames": 749,
+    "extract_step": 15,
+    "extracted_frames": 50
+  },
   "train_A": {
     "filename": "train_A.mp4",
     "split": "train",

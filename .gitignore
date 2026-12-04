@@ -1,4 +1,3 @@
-# Virtual environment & IDE
 .venv/
 venv/
 .idea/
@@ -7,14 +6,23 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Raw data & frames (heavy files)
 data/raw_videos/
 data/frames/
+data/yolo_dataset/
+data/backup_*/
+train/
+
+weights/*
+!weights/best.pt
+*.pt
+*.onnx
+*.engine
+
 *.mp4
 *.avi
 *.mov
+!outputs/**/*.mp4
 
-# Training logs & temporary runs
 runs/
 wandb/
 *.log
