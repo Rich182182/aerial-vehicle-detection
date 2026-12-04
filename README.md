@@ -37,17 +37,15 @@ Frames were sampled at **2 FPS** (`extract_step = round(fps / 2)`) from the Pexe
 
 ### Verified Ground-Truth Showcase Videos
 
+### Verified Ground-Truth Showcase Videos
+
 | `train_A` (Interchange) | `train_B` (Rural Highway) |
 | :---: | :---: |
-| [Watch gt_train_A.mp4](outputs/gt_showcase/gt_train_A.mp4) | [Watch gt_train_B.mp4](outputs/gt_showcase/gt_train_B.mp4) |
+| <video src="https://github.com/user-attachments/assets/9851da6d-f3c0-4c73-aed4-bb0b73885770" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/1114bbee-a2c1-4ca8-8ae3-ed07051f176f" controls="controls" width="100%"></video> |
 
 | `train_C` (Highway Oblique) | `train_D` (Urban Intersection) |
 | :---: | :---: |
-| [Watch gt_train_C.mp4](outputs/gt_showcase/gt_train_C.mp4) | [Watch gt_train_D.mp4](outputs/gt_showcase/gt_train_D.mp4) |
-
-| `eval_1` (Nadir City Road) | `eval_2` (Highway Interchange) |
-| :---: | :---: |
-| [Watch gt_eval_1.mp4](outputs/gt_showcase/gt_eval_1.mp4) | [Watch gt_eval_2.mp4](outputs/gt_showcase/gt_eval_2.mp4) |
+| <video src="https://github.com/user-attachments/assets/197477fa-bab8-4c77-8ce1-27f760cc8957" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/c5f5ef51-bd80-4c02-95d2-fb1e6ff2723a" controls="controls" width="100%"></video> |
 
 ---
 
@@ -94,14 +92,15 @@ Evaluated once on the held-out `eval` split (`eval_1` + `eval_2`) using `weights
 
 | `eval_1` (Low-Altitude Nadir) | `eval_2` (High-Altitude Interchange) |
 | :---: | :---: |
-| ![eval_1 sample 1](outputs/eval_frames/vis_eval_1_00000.jpg) | ![eval_2 sample 1](outputs/eval_frames/vis_eval_2_00000.jpg) |
+| ![eval_1 sample 1](outputs/eval_frames/vis_eval_1_00000.jpg) | ![eval_2 sample 1](outputs/eval_frames/vis_eval_2_00060.jpg) |
 | ![eval_1 sample 2](outputs/eval_frames/vis_eval_1_00330.jpg) | ![eval_2 sample 2](outputs/eval_frames/vis_eval_2_00735.jpg) |
 
 ### Detector Demo Videos (`eval`)
 
-| `demo_eval_1.mp4` (`0–200 m` Nadir) | `demo_eval_2.mp4` (`0–200 m` & `200–400 m`) |
+
+| `eval_1` (Nadir City Road) | `eval_2` (Highway Interchange) |
 | :---: | :---: |
-| [Watch demo_eval_1.mp4](outputs/demo_eval_1.mp4) | [Watch demo_eval_2.mp4](outputs/demo_eval_2.mp4) |
+| <video src="https://github.com/user-attachments/assets/85305ca0-80e3-48e9-a14f-3afc096e6277" controls="controls" width="100%"></video> | <video src="https://github.com/user-attachments/assets/a9ee2214-47f5-4262-97b9-a45100cdb0ec" controls="controls" width="100%"></video> |
 
 ### Error Analysis
 * **Domain & scale mismatch (`eval_1`):** Training data (`train_A`, `train_B`, `train_D`) is dominated by small oblique objects (`10–30 px`, including dense scooters in `train_D` and sub-12 px horizon targets), whereas `eval_1` is a low-altitude 90° nadir clip with large `150+ px` vehicles. Trained from scratch at `446,973` parameters without COCO pretraining, the detector over-specialized on small local contrast features—fragmenting large nadir cars into multiple overlapping boxes and firing repeatedly on rectangular drainage grates and red umbrellas (`743 FP` in `0–200 m`).
