@@ -11,6 +11,12 @@ data/frames/
 data/yolo_dataset/
 data/backup_*/
 train/
+data/final_labels/
+data/auto_label_audit.json
+outputs/auto_showcase/
+outputs/eval_frames/
+outputs/benchmark_charts.png
+outputs/benchmark_results.json
 
 weights/*
 !weights/best.pt
@@ -20,6 +26,7 @@ weights/*
 
 *.mp4
 *.avi
+*.mov
 *.mov
 !outputs/**/*.mp4
 
