@@ -20,7 +20,7 @@ INIT_WEIGHTS_PATH = CONFIGS_DIR / "yolo11_p3p4_sub500k_init.pt"
 MODEL_YAML_PATH = CONFIGS_DIR / "yolo11n_sub500k.yaml"
 
 RUNS_DIR = PROJECT_ROOT / "runs" / "detect"
-BEST_PT_PATH = RUNS_DIR / "yolo11_p3p4_sub500k_v2" / "weights" / "best.pt"
+BEST_PT_PATH = WEIGHTS_DIR / "yolo11_sub500k_vehicle.pt"
 BEST_ONNX_PATH = RUNS_DIR / "yolo11_p3p4_sub500k_v2" / "weights" / "best.onnx"
 BEST_ENGINE_PATH = RUNS_DIR / "yolo11_p3p4_sub500k_v2" / "weights" / "best_fp16.engine"
 

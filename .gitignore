@@ -19,8 +19,8 @@ outputs/benchmark_charts.png
 outputs/benchmark_results.json
 
 weights/*
-!weights/best.pt
 *.pt
+!weights/yolo11_sub500k_vehicle.pt
 *.onnx
 *.engine
 
